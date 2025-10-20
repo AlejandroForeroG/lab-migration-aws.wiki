@@ -1,0 +1,1 @@
+Bienvenido a la wiki. Para la información del pryecto por favor remitirse al readme y a la carpeta docs 
